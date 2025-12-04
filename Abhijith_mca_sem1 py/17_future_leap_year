@@ -1,0 +1,7 @@
+leap_year=[]
+y1=int(input("enter current year"))
+y2=int(input("enter a future year"))
+while(y1<=y2):
+	if(y1%400=0) and (y1%100!=0):
+leap_year.append(y1)
+print(leap_year)
